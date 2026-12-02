@@ -7,7 +7,7 @@ export default {
     "Learn how to track customer retention patterns, understand repeat purchase behavior, and build lasting loyalty for your WooCommerce store.",
   category: "analytics",
   author: "Sync Sutra Team",
-  date: "August 3, 2026",
+  date: "August 5, 2026",
   readTime: "5 min read",
   featured: false,
   image: "/Customer-Analytics.png",
@@ -24,7 +24,7 @@ export default {
     </div>
 
     <!-- SECTION 1: WHY CUSTOMER RETENTION MATTERS -->
-    <div class="bg-gradient-to-r from-[#f3f0fd] to-white p-8 rounded-2xl border border-[#e2dbf7] mb-12">
+    <div class="bg-linear-to-r from-[#f3f0fd] to-white p-8 rounded-2xl border border-[#e2dbf7] mb-12">
       <h2 class="text-3xl font-bold text-[#120d26] mb-4">Why Customer Retention Matters</h2>
       <p class="text-lg text-[#524673] leading-relaxed mb-4">
         Tracking customer retention helps you understand your store's health and growth potential.
@@ -144,7 +144,7 @@ export default {
     </div>
 
     <!-- SECTION 4: HOW SYNC SUTRA HELPS -->
-    <div class="bg-gradient-to-r from-[#7955e6]/5 to-white p-8 rounded-2xl border border-[#7955e6]/20 mb-12">
+    <div class="bg-linear-to-r from-[#7955e6]/5 to-white p-8 rounded-2xl border border-[#7955e6]/20 mb-12">
       <div class="flex items-center gap-3 mb-6">
         <span class="text-3xl">⚡</span>
         <h2 class="text-3xl font-bold text-[#120d26]">How Sync Sutra Helps You Understand Customers</h2>
@@ -152,35 +152,35 @@ export default {
       
       <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
         <div class="bg-white p-5 rounded-xl border border-[#e2dbf7] flex items-start gap-3">
-          <span class="text-2xl flex-shrink-0">📊</span>
+          <span class="text-2xl shrink-0">📊</span>
           <div>
             <h4 class="text-[#120d26] font-semibold">Complete Customer View</h4>
             <p class="text-[#524673] text-sm">See all your customer data in one place—total customers, repeat purchases, and more</p>
           </div>
         </div>
         <div class="bg-white p-5 rounded-xl border border-[#e2dbf7] flex items-start gap-3">
-          <span class="text-2xl flex-shrink-0">🎯</span>
+          <span class="text-2xl shrink-0">🎯</span>
           <div>
             <h4 class="text-[#120d26] font-semibold">Top Customer Identification</h4>
             <p class="text-[#524673] text-sm">Know who your best customers are and what they buy</p>
           </div>
         </div>
         <div class="bg-white p-5 rounded-xl border border-[#e2dbf7] flex items-start gap-3">
-          <span class="text-2xl flex-shrink-0">📈</span>
+          <span class="text-2xl shrink-0">📈</span>
           <div>
             <h4 class="text-[#120d26] font-semibold">Customer Lifetime Value</h4>
             <p class="text-[#524673] text-sm">Track the total revenue per customer and identify high-value segments</p>
           </div>
         </div>
         <div class="bg-white p-5 rounded-xl border border-[#e2dbf7] flex items-start gap-3">
-          <span class="text-2xl flex-shrink-0">📤</span>
+          <span class="text-2xl shrink-0">📤</span>
           <div>
             <h4 class="text-[#120d26] font-semibold">Exportable Reports</h4>
             <p class="text-[#524673] text-sm">Share customer insights with your team via CSV or Excel exports</p>
           </div>
         </div>
         <div class="bg-white p-5 rounded-xl border border-[#e2dbf7] flex items-start gap-3 md:col-span-2">
-          <span class="text-2xl flex-shrink-0">🔄</span>
+          <span class="text-2xl shrink-0">🔄</span>
           <div>
             <h4 class="text-[#120d26] font-semibold">Multi-Store Customer Data</h4>
             <p class="text-[#524673] text-sm">If you run multiple stores, see customer data from all stores in one unified dashboard</p>

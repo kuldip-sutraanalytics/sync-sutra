@@ -8,7 +8,7 @@ export default {
     "Scale your WooCommerce development business with Sync Sutra—the multi-store dashboard that helps you manage all your clients from one place.",
   category: "business",
   author: "Sync Sutra Team",
-  date: "August 3, 2026",
+  date: "August 5, 2026",
   readTime: "6 min read",
   featured: false,
   image: "/Freelancer-Toolkit.png",
@@ -25,7 +25,7 @@ export default {
     </div>
 
     <!-- SECTION 1: THE SCALING CHALLENGE -->
-    <div class="bg-gradient-to-r from-[#f3f0fd] to-white p-8 rounded-2xl border border-[#e2dbf7] mb-12">
+    <div class="bg-linear-to-r from-[#f3f0fd] to-white p-8 rounded-2xl border border-[#e2dbf7] mb-12">
       <h2 class="text-3xl font-bold text-[#120d26] mb-4">The Scaling Challenge</h2>
       <p class="text-lg text-[#524673] leading-relaxed mb-6">Every new client adds complexity:</p>
       
@@ -54,7 +54,7 @@ export default {
     </div>
 
     <!-- SECTION 2: SYNC SUTRA FOR FREELANCERS -->
-    <div class="bg-gradient-to-r from-[#7955e6]/5 to-white p-8 rounded-2xl border border-[#7955e6]/20 mb-12">
+    <div class="bg-linear-to-r from-[#7955e6]/5 to-white p-8 rounded-2xl border border-[#7955e6]/20 mb-12">
       <div class="flex items-center gap-3 mb-6">
         <span class="text-3xl">⚡</span>
         <h2 class="text-3xl font-bold text-[#120d26]">How Sync Sutra Helps Freelance Developers</h2>
@@ -62,42 +62,42 @@ export default {
       
       <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
         <div class="bg-white p-5 rounded-xl border border-[#e2dbf7] flex items-start gap-3">
-          <span class="text-2xl flex-shrink-0">🏪</span>
+          <span class="text-2xl shrink-0">🏪</span>
           <div>
             <h4 class="text-[#120d26] font-semibold">Connect All Client Stores</h4>
             <p class="text-[#524673] text-sm">Connect unlimited WooCommerce stores to one dashboard. See all your client data in one place.</p>
           </div>
         </div>
         <div class="bg-white p-5 rounded-xl border border-[#e2dbf7] flex items-start gap-3">
-          <span class="text-2xl flex-shrink-0">📤</span>
+          <span class="text-2xl shrink-0">📤</span>
           <div>
             <h4 class="text-[#120d26] font-semibold">Auto-Deliver Client Reports</h4>
             <p class="text-[#524673] text-sm">Schedule daily, weekly, or monthly reports. Get reports exports delivered straight to your inbox.</p>
           </div>
         </div>
         <div class="bg-white p-5 rounded-xl border border-[#e2dbf7] flex items-start gap-3">
-          <span class="text-2xl flex-shrink-0">👥</span>
+          <span class="text-2xl shrink-0">👥</span>
           <div>
             <h4 class="text-[#120d26] font-semibold">Share Access with Clients</h4>
             <p class="text-[#524673] text-sm">Give clients read-only access to their store data—no admin privileges needed.</p>
           </div>
         </div>
         <div class="bg-white p-5 rounded-xl border border-[#e2dbf7] flex items-start gap-3">
-          <span class="text-2xl flex-shrink-0">📊</span>
+          <span class="text-2xl shrink-0">📊</span>
           <div>
             <h4 class="text-[#120d26] font-semibold">Real-Time Dashboards</h4>
             <p class="text-[#524673] text-sm">Three powerful dashboards—Today, Lifetime, and Custom—give you instant visibility into client performance.</p>
           </div>
         </div>
         <div class="bg-white p-5 rounded-xl border border-[#e2dbf7] flex items-start gap-3">
-          <span class="text-2xl flex-shrink-0">📋</span>
+          <span class="text-2xl shrink-0">📋</span>
           <div>
             <h4 class="text-[#120d26] font-semibold">Interactive Data Tables</h4>
             <p class="text-[#524673] text-sm">View orders, products, and customers in compact tables. Filter, sort, and switch between clients with one click.</p>
           </div>
         </div>
         <div class="bg-white p-5 rounded-xl border border-[#e2dbf7] flex items-start gap-3">
-          <span class="text-2xl flex-shrink-0">🔔</span>
+          <span class="text-2xl shrink-0">🔔</span>
           <div>
             <h4 class="text-[#120d26] font-semibold">Low-Stock Alerts</h4>
             <p class="text-[#524673] text-sm">Set per-product thresholds and get notified before your clients run out of stock.</p>

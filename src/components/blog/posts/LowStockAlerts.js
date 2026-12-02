@@ -7,7 +7,7 @@ export default {
     "Master inventory management with automated low-stock alerts that keep your store running smoothly and maximize sales.",
   category: "inventory",
   author: "Sync Sutra Team",
-  date: "August 3, 2026",
+  date: "August 6, 2026",
   readTime: "4 min read",
   featured: false,
   image: "/Low-Stock-Alerts.png",
@@ -24,7 +24,7 @@ export default {
     </div>
 
     <!-- SECTION 1: WHY LOW-STOCK ALERTS MATTER -->
-    <div class="bg-gradient-to-r from-[#f3f0fd] to-white p-8 rounded-2xl border border-[#e2dbf7] mb-12">
+    <div class="bg-linear-to-r from-[#f3f0fd] to-white p-8 rounded-2xl border border-[#e2dbf7] mb-12">
       <h2 class="text-3xl font-bold text-[#120d26] mb-4">Why Low-Stock Alerts Are Critical</h2>
       <p class="text-lg text-[#524673] leading-relaxed mb-6">The cost of stockouts goes beyond lost revenue:</p>
       
@@ -58,7 +58,7 @@ export default {
 
     <!-- Step 1 -->
     <div class="flex flex-col md:flex-row gap-6 bg-white p-6 rounded-xl border border-[#e2dbf7] mb-6 hover:border-[#7955e6] transition-all">
-      <div class="flex-shrink-0 flex items-center justify-center w-full md:w-32 h-24 bg-gradient-to-br from-[#7955e6]/20 to-[#7955e6]/5 rounded-lg">
+      <div class="shrink-0 flex items-center justify-center w-full md:w-32 h-24 bg-linear-to-br from-[#7955e6]/20 to-[#7955e6]/5 rounded-lg">
         <span class="text-4xl">🎯</span>
       </div>
       <div class="flex-1">
@@ -95,7 +95,7 @@ export default {
 
     <!-- Step 2 -->
     <div class="flex flex-col md:flex-row gap-6 bg-white p-6 rounded-xl border border-[#e2dbf7] mb-6 hover:border-[#7955e6] transition-all">
-      <div class="flex-shrink-0 flex items-center justify-center w-full md:w-32 h-24 bg-gradient-to-br from-[#7955e6]/20 to-[#7955e6]/5 rounded-lg">
+      <div class="shrink-0 flex items-center justify-center w-full md:w-32 h-24 bg-linear-to-br from-[#7955e6]/20 to-[#7955e6]/5 rounded-lg">
         <span class="text-4xl">⚡</span>
       </div>
       <div class="flex-1">
@@ -124,7 +124,7 @@ export default {
 
     <!-- Step 3 -->
     <div class="flex flex-col md:flex-row gap-6 bg-white p-6 rounded-xl border border-[#e2dbf7] mb-12 hover:border-[#7955e6] transition-all">
-      <div class="flex-shrink-0 flex items-center justify-center w-full md:w-32 h-24 bg-gradient-to-br from-[#7955e6]/20 to-[#7955e6]/5 rounded-lg">
+      <div class="shrink-0 flex items-center justify-center w-full md:w-32 h-24 bg-linear-to-br from-[#7955e6]/20 to-[#7955e6]/5 rounded-lg">
         <span class="text-4xl">📋</span>
       </div>
       <div class="flex-1">
@@ -218,7 +218,7 @@ export default {
     </div>
 
     <!-- SECTION 5: BENEFITS -->
-    <div class="bg-gradient-to-r from-[#7955e6]/5 to-white p-8 rounded-2xl border border-[#7955e6]/20 mb-12">
+    <div class="bg-linear-to-r from-[#7955e6]/5 to-white p-8 rounded-2xl border border-[#7955e6]/20 mb-12">
       <h2 class="text-2xl font-bold text-[#120d26] mb-6 text-center">✅ Benefits of Automated Low-Stock Alerts with Sync Sutra</h2>
       
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">

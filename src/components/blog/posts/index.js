@@ -6,3 +6,4 @@ export { default as automateReports } from "./AutomateWoocommerceReports";
 export { default as lowStockAlerts } from "./LowStockAlerts";
 export { default as cohortAnalysis } from "./CustomerCohortAnalysis"
 export { default as freelanceToolkit } from "./FreelanceWoocommerceDeveloperToolkit"
+export { default as WooOrdersToSheet } from "./WooOrdersToSheet"

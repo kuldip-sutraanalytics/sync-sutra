@@ -101,7 +101,7 @@ export default {
     </div>
 
     <!-- HOW SYNC SUTRA HELPS -->
-    <div class="bg-gradient-to-r from-[#7955e6]/5 to-white p-8 rounded-2xl border border-[#7955e6]/20 mb-12">
+    <div class="bg-linear-to-r from-[#7955e6]/5 to-white p-8 rounded-2xl border border-[#7955e6]/20 mb-12">
       <div class="flex items-center gap-3 mb-6">
         <span class="text-3xl">⚡</span>
         <h2 class="text-3xl font-bold text-[#120d26]">How Sync Sutra Automates Your Reports</h2>
@@ -109,35 +109,35 @@ export default {
       
       <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
         <div class="bg-white p-5 rounded-xl border border-[#e2dbf7] flex items-start gap-3">
-          <span class="text-2xl flex-shrink-0">📤</span>
+          <span class="text-2xl shrink-0">📤</span>
           <div>
             <h4 class="text-[#120d26] font-semibold">Auto-Export to Your Inbox</h4>
             <p class="text-[#524673] text-sm">Get Orders, Products, Customers, and Store Performance reports delivered directly to your email in CSV or Excel format</p>
           </div>
         </div>
         <div class="bg-white p-5 rounded-xl border border-[#e2dbf7] flex items-start gap-3">
-          <span class="text-2xl flex-shrink-0">📅</span>
+          <span class="text-2xl shrink-0">📅</span>
           <div>
             <h4 class="text-[#120d26] font-semibold">Custom Schedules</h4>
             <p class="text-[#524673] text-sm">Choose daily, weekly, or monthly frequencies—or set custom intervals that work for your business</p>
           </div>
         </div>
         <div class="bg-white p-5 rounded-xl border border-[#e2dbf7] flex items-start gap-3">
-          <span class="text-2xl flex-shrink-0">👥</span>
+          <span class="text-2xl shrink-0">👥</span>
           <div>
             <h4 class="text-[#120d26] font-semibold">Share with Your Team</h4>
             <p class="text-[#524673] text-sm">Add multiple recipients so your entire team stays informed and aligned</p>
           </div>
         </div>
         <div class="bg-white p-5 rounded-xl border border-[#e2dbf7] flex items-start gap-3">
-          <span class="text-2xl flex-shrink-0">📊</span>
+          <span class="text-2xl shrink-0">📊</span>
           <div>
             <h4 class="text-[#120d26] font-semibold">All Your Store Data</h4>
             <p class="text-[#524673] text-sm">Orders, products, customers, revenue, trends, and more—everything you need in one place</p>
           </div>
         </div>
         <div class="bg-white p-5 rounded-xl border border-[#e2dbf7] flex items-start gap-3 md:col-span-2">
-          <span class="text-2xl flex-shrink-0">🚀</span>
+          <span class="text-2xl shrink-0">🚀</span>
           <div>
             <h4 class="text-[#120d26] font-semibold">No Code Required</h4>
             <p class="text-[#524673] text-sm">Set up automated reports in minutes with zero technical skills—just connect your store and choose your preferences</p>

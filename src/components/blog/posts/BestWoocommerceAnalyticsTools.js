@@ -7,7 +7,7 @@ export default {
     "Discover why Sync Sutra is the ultimate analytics solution for WooCommerce store owners. Real-time insights, automated reports, and multi-store support all in one place.",
   category: "analytics",
   author: "Sync Sutra Team",
-  date: "August 3, 2026",
+  date: "August 4, 2026",
   readTime: "5 min read",
   featured: false,
   image: "/Best-Tool.png",
@@ -60,13 +60,13 @@ export default {
     </div>
 
     <!-- SECTION 2: KEY FEATURES -->
-    <div class="bg-gradient-to-r from-[#7955e6]/5 to-white p-8 rounded-2xl border border-[#7955e6]/20 mb-12">
+    <div class="bg-linear-to-r from-[#7955e6]/5 to-white p-8 rounded-2xl border border-[#7955e6]/20 mb-12">
       <h2 class="text-3xl font-bold text-[#120d26] mb-6">Key Features That Make Sync Sutra the Best</h2>
       
       <div class="space-y-4">
         <div class="bg-white p-5 rounded-xl border border-[#e2dbf7] hover:border-[#7955e6] transition-all">
           <div class="flex items-start gap-4">
-            <div class="flex-shrink-0 w-10 h-10 bg-[#7955e6] rounded-full flex items-center justify-center text-white font-bold text-lg">1</div>
+            <div class="shrink-0 w-10 h-10 bg-[#7955e6] rounded-full flex items-center justify-center text-white font-bold text-lg">1</div>
             <div>
               <h4 class="text-[#120d26] font-bold text-lg mb-1">Three Powerful Dashboards</h4>
               <p class="text-[#524673]">Get complete visibility with Today's Performance, Lifetime Summary, and Custom Analytics dashboards. Filter by date ranges like current year, previous month, or custom periods.</p>
@@ -76,7 +76,7 @@ export default {
         
         <div class="bg-white p-5 rounded-xl border border-[#e2dbf7] hover:border-[#7955e6] transition-all">
           <div class="flex items-start gap-4">
-            <div class="flex-shrink-0 w-10 h-10 bg-[#7955e6] rounded-full flex items-center justify-center text-white font-bold text-lg">2</div>
+            <div class="shrink-0 w-10 h-10 bg-[#7955e6] rounded-full flex items-center justify-center text-white font-bold text-lg">2</div>
             <div>
               <h4 class="text-[#120d26] font-bold text-lg mb-1">Interactive Data Tables</h4>
               <p class="text-[#524673]">View orders, products, and customers in compact, fast tables. Filter by date, sort by any column, and switch stores with a single click. Select only the columns you want to see.</p>
@@ -86,7 +86,7 @@ export default {
         
         <div class="bg-white p-5 rounded-xl border border-[#e2dbf7] hover:border-[#7955e6] transition-all">
           <div class="flex items-start gap-4">
-            <div class="flex-shrink-0 w-10 h-10 bg-[#7955e6] rounded-full flex items-center justify-center text-white font-bold text-lg">3</div>
+            <div class="shrink-0 w-10 h-10 bg-[#7955e6] rounded-full flex items-center justify-center text-white font-bold text-lg">3</div>
             <div>
               <h4 class="text-[#120d26] font-bold text-lg mb-1">Automated Email Reports</h4>
               <p class="text-[#524673]">Stop wasting time on spreadsheets. Schedule daily, weekly, or monthly reports and get them delivered to your inbox automatically in CSV or Excel format.</p>
@@ -96,7 +96,7 @@ export default {
         
         <div class="bg-white p-5 rounded-xl border border-[#e2dbf7] hover:border-[#7955e6] transition-all">
           <div class="flex items-start gap-4">
-            <div class="flex-shrink-0 w-10 h-10 bg-[#7955e6] rounded-full flex items-center justify-center text-white font-bold text-lg">4</div>
+            <div class="shrink-0 w-10 h-10 bg-[#7955e6] rounded-full flex items-center justify-center text-white font-bold text-lg">4</div>
             <div>
               <h4 class="text-[#120d26] font-bold text-lg mb-1">Multi-Store Management</h4>
               <p class="text-[#524673]">Connect unlimited stores and manage them from one dashboard. Compare performance, spot trends, and make data-driven decisions across your entire business.</p>
@@ -106,7 +106,7 @@ export default {
         
         <div class="bg-white p-5 rounded-xl border border-[#e2dbf7] hover:border-[#7955e6] transition-all">
           <div class="flex items-start gap-4">
-            <div class="flex-shrink-0 w-10 h-10 bg-[#7955e6] rounded-full flex items-center justify-center text-white font-bold text-lg">5</div>
+            <div class="shrink-0 w-10 h-10 bg-[#7955e6] rounded-full flex items-center justify-center text-white font-bold text-lg">5</div>
             <div>
               <h4 class="text-[#120d26] font-bold text-lg mb-1">Smart Alerts & Notifications</h4>
               <p class="text-[#524673]">Get low-stock alerts before you run out. Monitor key metrics and get notified when performance changes. Share access with your team members.</p>
