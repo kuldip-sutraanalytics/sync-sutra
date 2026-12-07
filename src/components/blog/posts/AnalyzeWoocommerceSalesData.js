@@ -7,7 +7,7 @@ export default {
         "Stop just collecting data. Learn which metrics matter, how to track them, and how to turn your WooCommerce sales data into actionable business insights.",
     category: "analytics",
     author: "Sync Sutra Team",
-    date: "December 5, 2026",
+    date: "December 7, 2026",
     readTime: "10 min read",
     featured: false,
     image: "/Analyze-Sales-Data.png",
