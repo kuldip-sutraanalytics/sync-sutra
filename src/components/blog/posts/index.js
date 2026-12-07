@@ -7,3 +7,4 @@ export { default as lowStockAlerts } from "./LowStockAlerts";
 export { default as cohortAnalysis } from "./CustomerCohortAnalysis"
 export { default as freelanceToolkit } from "./FreelanceWoocommerceDeveloperToolkit"
 export { default as WooOrdersToSheet } from "./WooOrdersToSheet"
+export { default as AnalyzeWoocommerceSalesData } from "./AnalyzeWoocommerceSalesData"
