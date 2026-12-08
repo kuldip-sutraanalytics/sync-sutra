@@ -52,12 +52,21 @@ export default function Header() {
     closeTimer.current = setTimeout(() => setOpen(null), 120);
   };
 
+  // Scroll to top if already on the home page; otherwise let Link navigate.
+  const goHome = (e) => {
+    if (pathname === "/") {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+  };
+
   return (
     <header className="sticky top-0 z-50 w-full border-b border-[#e2dbf7] bg-white">
       <div className="container-x flex h-16 items-center justify-between gap-4">
         {/* Logo */}
         <Link
           href="/"
+          onClick={goHome}
           className="flex shrink-0 items-center gap-2.5"
           aria-label="Sync Sutra home"
         >
@@ -93,7 +102,11 @@ export default function Header() {
                 onKeyDown={(e) => e.key === "Escape" && setOpen(null)}
               >
                 {item.href ? (
-                  <Link href={item.href} className={`${base} ${tone}`}>
+                  <Link
+                    href={item.href}
+                    onClick={item.href === "/" ? goHome : undefined}
+                    className={`${base} ${tone}`}
+                  >
                     {item.label}
                   </Link>
                 ) : (
@@ -197,6 +210,7 @@ export default function Header() {
                   {item.href ? (
                     <Link
                       href={item.href}
+                      onClick={item.href === "/" ? goHome : undefined}
                       className="block py-4 font-display text-xl font-bold"
                     >
                       {item.label}
@@ -251,7 +265,12 @@ export default function Header() {
               ))}
             </ul>
             <div className="mt-8 grid gap-3">
-              <a href={SITE.signupUrl} target="_blank" rel="noopener noreferrer" className="btn-primary">
+              <a
+                href={SITE.signupUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-primary"
+              >
                 Start free <ArrowRight className="h-4 w-4" />
               </a>
               <a href={SITE.loginUrl} className="btn-secondary">

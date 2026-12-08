@@ -11,6 +11,7 @@ const MAIN_FEATURES = [
 ];
 
 export const NAV = [
+  { label: "Home", href: "/" },
   {
     label: "Features",
     children: [
