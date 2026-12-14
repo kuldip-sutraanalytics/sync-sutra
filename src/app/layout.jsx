@@ -152,6 +152,7 @@ export default function RootLayout({ children }) {
           href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@400,500,700,800,900&display=swap"
         />
         <JsonLd data={orgLd} />
+        <script src="https://analytics.ahrefs.com/analytics.js" data-key="Wly0M+0c5HqeFwyXT6zAlw" async></script>
       </head>
       <body
         className="bg-[#f3f0fd] text-[#120d26] antialiased"
