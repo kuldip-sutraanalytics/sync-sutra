@@ -1,7 +1,7 @@
 export const SITE = {
   name: "Sync Sutra",
   tagline: "One Sync. Endless Insights.",
-  url: process.env.NEXT_PUBLIC_SITE_URL || "https://syncsutra.io",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://www.syncsutra.io",
   appUrl: process.env.NEXT_PUBLIC_APP_URL || "https://app.syncsutra.io",
   email: "support@syncsutra.io",
   company: "Sutra Analytics Private Limited",
