@@ -153,7 +153,10 @@ export default function RootLayout({ children }) {
         />
         <JsonLd data={orgLd} />
       </head>
-      <body className="bg-[#f3f0fd] text-[#120d26] antialiased">
+      <body
+        className="bg-[#f3f0fd] text-[#120d26] antialiased"
+        suppressHydrationWarning
+      >
         <ScrollProgress />
         <Header />
         <main id="main">{children}</main>

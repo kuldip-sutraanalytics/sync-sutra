@@ -9,3 +9,4 @@ export { default as freelanceToolkit } from "./FreelanceWoocommerceDeveloperTool
 export { default as WooOrdersToSheet } from "./WooOrdersToSheet"
 export { default as AnalyzeWoocommerceSalesData } from "./AnalyzeWoocommerceSalesData"
 export { default as RefundManagement } from "./RefundManagement"
+export {default as ValuableCustomers} from "./ValuableCustomers"
