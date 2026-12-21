@@ -11,3 +11,4 @@ export { default as AnalyzeWoocommerceSalesData } from "./AnalyzeWoocommerceSale
 export { default as RefundManagement } from "./RefundManagement"
 export {default as ValuableCustomers} from "./ValuableCustomers"
 export {default as DailyWooCommerceReports} from "./DailyWooCommerceReports"
+export {default as OrderManagement} from "./OrderManagement"
